@@ -4,7 +4,7 @@
 
 完整解压后双击 `FYDataStudio.exe`，命令行使用 `fydata.exe`。请保留同目录的 `_internal` 文件夹。首次登录建议先安装官方 FYDataService，并使用自己的账号。
 
-ZIP 的 SHA-256 为 `0d5c757801b1233387211f1b249f85fb2f703e2b2ebbe58dae3df6006bdbad0f`。带截图的说明见解压目录下的 `使用说明.md`。
+说明见解压目录下的 `使用说明.md`。
 
 FYData Studio 是面向国家卫星气象中心（NSMC）风云卫星数据的检索、校验与在线直连下载工具，提供**桌面端（`FYDataStudio.exe`）**与**机器可读命令行（`fydata.exe`）**双入口，两者共享同一份加密登录会话与本地 SQLite 任务台账。
 
