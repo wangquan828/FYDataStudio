@@ -28,7 +28,8 @@ FYData Studio 把“选产品 → 定时间或导表格 → 查缺口 → 直接
 ### 2. 登录风云账号
 输入你自己的国家卫星气象中心（NSMC）账号和密码即可登录。
 
-- **首次登录前提**：建议电脑上先安装国家卫星气象中心官网免费的官方客户端（`FYDataService`）下载链接：https://data.nsmc.org.cn/DataPortal/cn/support/pcclient.html，**装完放着就行，平时不用打开**。本工具登录时会自动识别它，不需要额外配置。
+- **首次登录前提**：建议电脑上先安装国家卫星气象中心官网免费的官方客户端（`FYDataService`）下载链接：https://data.nsmc.org.cn/DataPortal/cn/support/pcclient.html
+- **装完放着就行，平时不用打开**。本工具登录时会自动识别，不需要额外配置。
 - 如果官方客户端装在自定义路径没被自动找到，点登录弹窗里的 **浏览…**，选中官方客户端目录里的 `resources\app.asar`（只需选一次）。
 - 密码不会保存，登录凭证和下载记录都只存在你本机用户目录（`%LOCALAPPDATA%\FYDataTool\`）下，把程序文件夹发给别人不会带出任何个人账号信息。
 
